@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#14251e">
+  <meta name="description" content="Casa Di Nhoque — conheça nossas opções de nhoques artesanais e faça seu pedido.">
+  <title>Casa Di Nhoque | O melhor da vida</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">
+    <span>Feito com carinho, servido com sabor.</span>
+    <a href="#cardapio">Conheça nosso cardápio <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Casa Di Nhoque - início">
+        <span class="brand-mark">CDN</span>
+        <span class="brand-name">Casa <strong>Di Nhoque</strong><small>O MELHOR DA VIDA</small></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Nossa casa</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button" id="searchToggle" aria-label="Abrir busca" title="Buscar produtos">⌕</button>
+        <button class="cart-button" id="openCart" aria-label="Abrir pedido">
+          <span class="cart-icon">＋</span> Meu pedido <b id="cartCount">0</b>
+        </button>
+      </div>
+    </div>
+    <div class="search-bar container" id="searchBar" hidden>
+      <label for="searchInput">Buscar no cardápio</label>
+      <input type="search" id="searchInput" placeholder="Ex.: nhoque recheado">
+      <button class="text-button" id="clearSearch">Limpar</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-image" role="img" aria-label="Prato de nhoque com molho e ervas"></div>
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow"><span></span> CASA DI NHOQUE · ITAIM PAULISTA</p>
+        <h1>O melhor da vida<br>tem sabor de <em>nhoque.</em></h1>
+        <p class="hero-copy">Uma variedade de sabores para transformar sua refeição em um momento especial.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#cardapio">Explorar cardápio <span>↗</span></a>
+          <a class="button button-outline" href="#sobre">Conheça nossa casa</a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span>TRADIÇÃO • SABOR • CARINHO</span></div>
+      </div>
+      <div class="hero-stamp"><span>FEITO</span><strong>com<br>carinho</strong><span>♡</span></div>
+    </section>
+
+    <section class="category-section section-pad">
+      <div class="container">
+        <div class="section-heading heading-row">
+          <div>
+            <p class="eyebrow eyebrow-dark">ESCOLHA O SEU FAVORITO</p>
+            <h2>Um mundo de <em>sabores.</em></h2>
+          </div>
+          <p class="heading-description">Do clássico ao especial, descubra as opções da Casa Di Nhoque.</p>
+        </div>
+        <div class="category-grid" id="categoryGrid">
+          <button class="category-card is-active" data-category="todos">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=600&q=85" alt="" loading="lazy">
+            <span>Todos</span>
+          </button>
+          <button class="category-card" data-category="tradicional">
+            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=85" alt="" loading="lazy">
+            <span>Tradicionais</span>
+          </button>
+          <button class="category-card" data-category="recheado">
+            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=85" alt="" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=85'">
+            <span>Recheados</span>
+          </button>
+          <button class="category-card" data-category="doce">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=600&q=85" alt="" loading="lazy">
+            <span>Doces</span>
+          </button>
+          <button class="category-card" data-category="especial">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=600&q=85" alt="" loading="lazy">
+            <span>Especiais</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-banners">
+      <div class="container banner-grid">
+        <a class="feature-banner banner-one" href="#cardapio">
+          <div><span>FEITO PARA VOCÊ</span><h3>Seu próximo<br>prato favorito.</h3><b>EXPLORE O CARDÁPIO ↗</b></div>
+          <span class="banner-decoration">✳</span>
+        </a>
+        <a class="feature-banner banner-two" href="#contato">
+          <div><span>VONTADE DE NHOQUE?</span><h3>Peça pelo<br>WhatsApp.</h3><b>FALE COM A GENTE ↗</b></div>
+          <span class="banner-decoration">♡</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="cardapio">
+      <div class="container">
+        <div class="menu-heading">
+          <p class="eyebrow">DA NOSSA COZINHA PARA A SUA MESA</p>
+          <h2>Nosso <em>cardápio.</em></h2>
+          <p>Escolha uma categoria e encontre seu próximo sabor favorito.</p>
+        </div>
+
+        <div class="menu-toolbar">
+          <div class="filter-tabs" id="filterTabs" role="group" aria-label="Filtrar cardápio">
+            <button class="filter-tab is-active" data-category="todos">Todos</button>
+            <button class="filter-tab" data-category="tradicional">Tradicionais</button>
+            <button class="filter-tab" data-category="recheado">Recheados</button>
+            <button class="filter-tab" data-category="doce">Doces</button>
+            <button class="filter-tab" data-category="especial">Especiais</button>
+          </div>
+          <span class="result-count" id="resultCount"></span>
+        </div>
+
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <div class="empty-state" id="emptyState" hidden>
+          <span>⌕</span><h3>Nenhum produto encontrado</h3><p>Tente outro termo ou escolha uma categoria diferente.</p>
+          <button class="button button-dark" id="resetFilters">Ver todos os produtos</button>
+        </div>
+
+        <div class="menu-bottom">
+          <p>Não encontrou o que procurava?</p>
+          <button class="button button-outline-light" id="externalMenuButton">Ver cardápio completo <span>↗</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="sobre">
+      <div class="container about-grid">
+        <div class="about-photo">
+          <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1000&q=90" alt="Prato de massa servido à mesa" loading="lazy">
+          <div class="photo-label"><strong>Casa Di Nhoque</strong><span>O melhor da vida</span></div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow eyebrow-dark">MAIS QUE UMA REFEIÇÃO</p>
+          <h2>Um sabor que<br>faz <em>parte da vida.</em></h2>
+          <p>A Casa Di Nhoque reúne diferentes combinações para quem aprecia uma boa massa. Conheça nossas opções e encontre a sua preferida.</p>
+          <p class="small-note">Esta apresentação é uma demonstração conceitual. A história e os diferenciais oficiais da marca devem ser confirmados com o estabelecimento.</p>
+          <a class="button button-dark" href="#contato">Entre em contato <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contato">
+      <div class="container contact-inner">
+        <div>
+          <p class="eyebrow">VAMOS CONVERSAR?</p>
+          <h2>Seu próximo nhoque<br>está a uma mensagem de <em>distância.</em></h2>
+          <p>Entre em contato para consultar as opções e fazer seu pedido.</p>
+        </div>
+        <a class="button button-gold" id="contactWhatsApp" href="#" target="_blank" rel="noopener">Chamar no WhatsApp <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#inicio">
+        <span class="brand-mark">CDN</span>
+        <span class="brand-name">Casa <strong>Di Nhoque</strong><small>O MELHOR DA VIDA</small></span>
+      </a>
+      <p>Uma demonstração de site — informações sujeitas à confirmação do estabelecimento.</p>
+      <a href="#inicio" class="back-top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="productModal" hidden>
+    <section class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close-modal aria-label="Fechar">×</button>
+      <img id="modalImage" src="" alt="">
+      <div class="modal-content">
+        <span class="product-tag" id="modalCategory"></span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+        <p class="modal-note">Ingredientes, disponibilidade e valores devem ser confirmados com a Casa Di Nhoque.</p>
+        <button class="button button-dark" id="modalAddButton">Adicionar ao pedido</button>
+      </div>
+    </section>
+  </div>
+
+  <div class="drawer-backdrop" id="cartBackdrop" hidden>
+    <aside class="cart-drawer" aria-label="Meu pedido">
+      <div class="drawer-header">
+        <div><span class="eyebrow eyebrow-dark">CASA DI NHOQUE</span><h2>Meu pedido <span id="drawerCount">(0)</span></h2></div>
+        <button class="modal-close" id="closeCart" aria-label="Fechar carrinho">×</button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-empty" id="cartEmpty"><span>＋</span><h3>Seu pedido está vazio</h3><p>Adicione alguns sabores do nosso cardápio.</p></div>
+      <div class="cart-footer">
+        <label for="orderType">Como prefere receber?</label>
+        <select id="orderType"><option value="Retirada">Retirada</option><option value="Entrega">Entrega (consultar disponibilidade)</option></select>
+        <p class="cart-disclaimer">Valores e disponibilidade serão confirmados pelo estabelecimento no atendimento.</p>
+        <button class="button button-green button-full" id="sendOrder" disabled>Enviar pedido pelo WhatsApp ↗</button>
+        <button class="clear-cart" id="clearCart">Limpar pedido</button>
+      </div>
+    </aside>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
