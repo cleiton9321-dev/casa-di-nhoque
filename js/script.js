@@ -9,7 +9,7 @@
 const CONFIG = {
   // Número público exibido no perfil do Google Maps.
   // Formato internacional: 55 + DDD + número, somente dígitos.
-  whatsapp: "5511922092425",
+  whatsapp: "551192209-2425",
 
   // Cole aqui o endereço do cardápio externo atual.
   // Deixe vazio enquanto não tiver o link confirmado.
